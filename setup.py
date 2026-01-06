@@ -10,7 +10,7 @@ setup(name='gem-migrator',
       license = 'MIT',
       packages = find_packages(),
       install_requires = [
-          'PyNaCl==0.3.0',
+          'PyNaCl==1.6.2',
           'round==0.9.1'
       ],
       tests_require = [ 'tox' ],
